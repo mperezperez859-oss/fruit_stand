@@ -1,0 +1,17 @@
+C:\Users\mikha\OneDrive\Desktop\Fruit_stand\Fruit_stand\bin\Debug\net10.0-windows\Fruit_stand.exe
+C:\Users\mikha\OneDrive\Desktop\Fruit_stand\Fruit_stand\bin\Debug\net10.0-windows\Fruit_stand.deps.json
+C:\Users\mikha\OneDrive\Desktop\Fruit_stand\Fruit_stand\bin\Debug\net10.0-windows\Fruit_stand.runtimeconfig.json
+C:\Users\mikha\OneDrive\Desktop\Fruit_stand\Fruit_stand\bin\Debug\net10.0-windows\Fruit_stand.dll
+C:\Users\mikha\OneDrive\Desktop\Fruit_stand\Fruit_stand\bin\Debug\net10.0-windows\Fruit_stand.pdb
+C:\Users\mikha\OneDrive\Desktop\Fruit_stand\Fruit_stand\obj\Debug\net10.0-windows\Fruit_stand.Form1.resources
+C:\Users\mikha\OneDrive\Desktop\Fruit_stand\Fruit_stand\obj\Debug\net10.0-windows\Fruit_stand.Properties.Resources.resources
+C:\Users\mikha\OneDrive\Desktop\Fruit_stand\Fruit_stand\obj\Debug\net10.0-windows\Fruit_stand.csproj.GenerateResource.cache
+C:\Users\mikha\OneDrive\Desktop\Fruit_stand\Fruit_stand\obj\Debug\net10.0-windows\Fruit_stand.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mikha\OneDrive\Desktop\Fruit_stand\Fruit_stand\obj\Debug\net10.0-windows\Fruit_stand.AssemblyInfoInputs.cache
+C:\Users\mikha\OneDrive\Desktop\Fruit_stand\Fruit_stand\obj\Debug\net10.0-windows\Fruit_stand.AssemblyInfo.cs
+C:\Users\mikha\OneDrive\Desktop\Fruit_stand\Fruit_stand\obj\Debug\net10.0-windows\Fruit_stand.csproj.CoreCompileInputs.cache
+C:\Users\mikha\OneDrive\Desktop\Fruit_stand\Fruit_stand\obj\Debug\net10.0-windows\Fruit_stand.dll
+C:\Users\mikha\OneDrive\Desktop\Fruit_stand\Fruit_stand\obj\Debug\net10.0-windows\refint\Fruit_stand.dll
+C:\Users\mikha\OneDrive\Desktop\Fruit_stand\Fruit_stand\obj\Debug\net10.0-windows\Fruit_stand.pdb
+C:\Users\mikha\OneDrive\Desktop\Fruit_stand\Fruit_stand\obj\Debug\net10.0-windows\Fruit_stand.genruntimeconfig.cache
+C:\Users\mikha\OneDrive\Desktop\Fruit_stand\Fruit_stand\obj\Debug\net10.0-windows\ref\Fruit_stand.dll
